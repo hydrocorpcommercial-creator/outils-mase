@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Outils MASE</title>
+    <meta
+      name="description"
+      content="Outils MASE — Accès direct aux formulaires terrain : Audit Agence, Audit Chantier et Revue de véhicule."
+    />
+    <meta name="theme-color" content="#1D4ED8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Outils MASE" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="offline-banner" class="offline-banner hidden" role="status">
+      Hors connexion — réseau requis pour ouvrir et envoyer un formulaire.
+    </div>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <div class="topbar-brand">
+            <img src="./icons/icon.svg" alt="" class="topbar-logo" width="34" height="34" />
+            <div class="topbar-titles">
+              <span class="topbar-name">Outils MASE</span>
+              <span class="topbar-sub">Audits &amp; contrôles</span>
+            </div>
+          </div>
+          <button id="install-pwa-btn" type="button" class="btn btn-soft btn-sm hidden">
+            Installer
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <div class="section-header">
+          <h1 class="page-title">Choisir un formulaire</h1>
+          <p class="page-subtitle">Sélectionnez le contrôle à effectuer.</p>
+        </div>
+
+        <div id="forms-list" class="forms-list" role="list"></div>
+      </main>
+    </div>
+
+    <!-- Visionneuse plein écran Google Form -->
+    <div
+      id="form-viewer"
+      class="viewer-overlay hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="viewer-title"
+    >
+      <header class="viewer-bar">
+        <button id="viewer-back-btn" type="button" class="btn btn-ghost btn-sm">
+          ← Retour
+        </button>
+        <h2 id="viewer-title" class="viewer-title"></h2>
+        <a
+          id="viewer-external-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-soft btn-sm"
+          title="Ouvrir dans le navigateur"
+        >
+          Ouvrir ↗
+        </a>
+      </header>
+      <div class="viewer-body">
+        <div id="viewer-loading" class="viewer-loading">
+          <div class="spinner" aria-label="Chargement"></div>
+          <p>Chargement du formulaire…</p>
+          <p class="viewer-hint">
+            Si le formulaire demande une connexion Google Workspace et reste bloqué, appuyez sur
+            <strong>Ouvrir ↗</strong> en haut à droite.
+          </p>
+        </div>
+        <iframe
+          id="viewer-iframe"
+          title="Google Form"
+          class="viewer-iframe"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
