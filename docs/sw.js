@@ -1,4 +1,4 @@
-const CACHE_NAME = 'outils-mase-v4';
+const CACHE_NAME = 'outils-mase-v5';
 const APP_SHELL = [
   './',
   './index.html',

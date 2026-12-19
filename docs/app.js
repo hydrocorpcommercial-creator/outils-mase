@@ -40,6 +40,32 @@ const FORMS = [
       <circle cx="7" cy="18" r="2"/>
     </svg>`,
   },
+  {
+    id: 'declaration-qsse-terrain',
+    title: 'Déclaration QSSE & Terrain',
+    subtitle: 'Remontée terrain, sécurité & environnement',
+    formUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSfwZvuCa6mx-VtdvFrGwmy3csf3MZRmgoRyRJibDV7v6uGEpQ/viewform',
+    accentBg: '#FEF2F2',
+    accentColor: '#DC2626',
+    icon: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      <line x1="12" y1="8" x2="12" y2="12"/>
+      <line x1="12" y1="16" x2="12.01" y2="16"/>
+    </svg>`,
+  },
+  {
+    id: 'enregistrement-qsse',
+    title: 'Enregistrement QSSE',
+    subtitle: 'Suivi et enregistrement QSSE HYDROCORP',
+    formUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSek1xTux0aclmUypB-p6Kk32tJ-MlYObSe-LPNb2cJad5Q2DQ/viewform',
+    accentBg: '#EEF2FF',
+    accentColor: '#4338CA',
+    icon: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <polyline points="14 2 14 8 20 8"/>
+      <path d="m9 15 2 2 4-4"/>
+    </svg>`,
+  },
 ];
 
 let deferredInstallPrompt = null;

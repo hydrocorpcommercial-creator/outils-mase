@@ -1,10 +1,12 @@
 # Outils MASE — PWA Mobile
 
-Application mobile installable (**PWA** iOS & Android) donnant un accès direct aux 3 Google Forms terrain, sans connexion ni espace d'administration :
+Application mobile installable (**PWA** iOS & Android) donnant un accès direct aux 5 Google Forms terrain, sans connexion ni espace d'administration :
 
 1. **Audit Agence**
 2. **Audit Chantier**
 3. **Revue de véhicule**
+4. **Déclaration QSSE & Terrain**
+5. **Enregistrement QSSE**
 
 ## Modifier la liste des formulaires
 

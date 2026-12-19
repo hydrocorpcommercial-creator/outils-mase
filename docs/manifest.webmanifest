@@ -1,7 +1,7 @@
 {
   "name": "Outils MASE",
   "short_name": "Outils MASE",
-  "description": "Accès rapide aux formulaires terrain : Audit Agence, Audit Chantier et Revue de véhicule.",
+  "description": "Accès rapide aux formulaires terrain MASE : Audits, Revue de véhicule et QSSE.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
